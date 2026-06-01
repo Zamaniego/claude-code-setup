@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Claude Code Setup by Aumentra">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001e2b"/>
+      <stop offset="1" stop-color="#0a2e3d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ed64"/>
+      <stop offset="1" stop-color="#00c853"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="400" fill="url(#bg)"/>
+
+  <!-- subtle geometric grid -->
+  <g stroke="#00ed64" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="100" x2="1280" y2="100"/>
+    <line x1="0" y1="200" x2="1280" y2="200"/>
+    <line x1="0" y1="300" x2="1280" y2="300"/>
+    <line x1="320" y1="0" x2="320" y2="400"/>
+    <line x1="640" y1="0" x2="640" y2="400"/>
+    <line x1="960" y1="0" x2="960" y2="400"/>
+  </g>
+
+  <!-- Aumentra wordmark (top-left) -->
+  <g transform="translate(80,70)">
+    <rect x="0" y="-16" width="20" height="20" rx="4" fill="url(#accent)"/>
+    <text x="32" y="0" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="2" fill="#ffffff">AUMENTRA</text>
+  </g>
+
+  <!-- green accent bar -->
+  <rect x="80" y="150" width="64" height="6" rx="3" fill="url(#accent)"/>
+
+  <!-- title -->
+  <text x="80" y="214" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="58" font-weight="700" fill="#ffffff">Claude Code Setup</text>
+
+  <!-- subtitle -->
+  <text x="80" y="262" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="400" fill="#8b9daa">La estructura <tspan font-family="'JetBrains Mono',monospace" fill="#00ed64">.claude/</tspan> lista para producción — para Claude Code y Cowork.</text>
+
+  <!-- chips -->
+  <g font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#e6fef0">
+    <rect x="80" y="300" width="170" height="34" rx="17" fill="#00ed64" fill-opacity="0.10" stroke="#00ed64" stroke-opacity="0.5"/>
+    <text x="100" y="322">/onboard</text>
+    <rect x="262" y="300" width="150" height="34" rx="17" fill="#00ed64" fill-opacity="0.10" stroke="#00ed64" stroke-opacity="0.5"/>
+    <text x="282" y="322">/refine</text>
+    <rect x="424" y="300" width="270" height="34" rx="17" fill="#00ed64" fill-opacity="0.10" stroke="#00ed64" stroke-opacity="0.5"/>
+    <text x="444" y="322">hooks · agents · skills</text>
+  </g>
+
+  <!-- footer watermark -->
+  <text x="1200" y="372" text-anchor="end" font-family="'Inter',Arial,sans-serif" font-size="14" font-weight="500" letter-spacing="1" fill="#8b9daa">aumentra.com</text>
+</svg>

@@ -1,0 +1,9 @@
+# --- Claude foundation ---
+.claude/settings.local.json
+CLAUDE.local.md
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key

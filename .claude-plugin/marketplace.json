@@ -1,0 +1,20 @@
+{
+  "name": "claude-foundation",
+  "owner": {
+    "name": "Luis Zamaniego",
+    "email": "luis@aumentra.com"
+  },
+  "metadata": {
+    "description": "Claude Code Setup by Aumentra — a reusable .claude base for every project: skills, cost-aware subagents, deterministic hooks, and an interview-driven onboarding that self-improves.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "foundation",
+      "source": "./plugins/foundation",
+      "description": "State-of-the-art .claude base for Claude Code and Cowork — onboarding interview, self-improvement loop, deploy/secret guard hooks, planner/reviewer/researcher subagents, terse output style. Tuned for Opus 4.8 / Sonnet 4.6 / Haiku 4.5.",
+      "category": "workflow",
+      "keywords": ["claude-code", "claude-cowork", "setup", "onboarding", "hooks", "subagents", "template"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# CLAUDE.local.md — machine-only, gitignored
+
+- Local dev port: {{PORT}}
+- Local DB user/pass (this machine only): {{LOCAL_DB}}
+- Personal preferences that should not bind the team.
+
+# To reuse personal prefs across machines/worktrees, import from home instead:
+# @~/.claude/{{PROJECT_NAME}}-personal.md
