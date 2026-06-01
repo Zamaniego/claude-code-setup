@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Paquetes / artefactos
+*.zip
+*.skill
+
+# Secretos y locales (nunca subir)
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Dependencias
+node_modules/
